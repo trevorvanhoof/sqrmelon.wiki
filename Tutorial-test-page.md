@@ -17,7 +17,7 @@
 
 5A - Introduction to materials, how they're assigned in fField, and some tricks and explanations.
 6A - shared functions. Are only available inside of the fField function.
-   Show how to add a new function to Public and explain how this is then available in Ffield.
+   Show how to add a new function to Public (in default, public) and explain how this is then available only in Ffield.
 
 7A - How to find pre defined uniforms. Uniforms.xml inside of templates
 7B - Uniforms. How to create them , best place to put them. Difference between global uniforms. Or scene  How to add them to the Curve editor.
