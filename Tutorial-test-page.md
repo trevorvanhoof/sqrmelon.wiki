@@ -9,15 +9,17 @@
 3A - brief explanation of how a scene is made from different files with the compiler when a file is changed and saved
 3B - Go more in depth and explain the structure, fField, material etc..
 3C - How to find the file that has all the different shapes like box , sphere
-3D - How to add one shape to fField, move it, rotate it. Assign a basic color with Albedo.  >> Box
-3E - how to add a 2nd shape, add a color and have them both in the same scene. >> Sphere . Rinse repeat for more shapes
+3D - How to add one shape to fField, move it, rotate it. Assign a basic color with Albedo. Box
+3E - how to add a 2nd shape, add a color and have them both in the same scene.  Sphere . Rinse repeat for more shapes
 3F - How to use something like uTime ? to make a shape move (sin) and rotate (endlessly)
 
 4A - How to find different ways to combine functions like fOpUnionRound, fOpUnionChamfer, intersection, difference, show with a box and a sphere. Show mercury library online for references.
 
 5A - Introduction to materials, how they're assigned in fField, and some tricks and explanations.
-6A - shared functions.
-   Show how to add a new function to shared and explain how this is then available in Ffield and every other scene ??
+6A - shared functions. Are only available inside of the fField function.
+   Show how to add a new function to shared and explain how this is then available in Ffield.
 
-7A - Uniforms. How to create them , best place to put them. How to add them to the Curve editor.
+7A - Uniforms. How to create them , best place to put them. Difference between global uniforms. Or scene  How to add them to the Curve editor.
 How to draw some basic animations with a cube, 2 vec3 , position, rotation.
+7B - How to find pre defined uniforms. Uniforms.xml inside of templates. 
+7C -  
