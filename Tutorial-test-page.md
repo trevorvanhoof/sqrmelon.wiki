@@ -1,5 +1,5 @@
 1 - how to git/ clone download zip of sqrmelon
-1B - how to install sublime text / notepad ++ / pycharm / Visual studio
+1B - how to install python and QT (from docs)sublime text / notepad ++ / pycharm / Visual studio
               Mention you can run sqrmelon from Pycharm
 1C- setup guide how to install
 
