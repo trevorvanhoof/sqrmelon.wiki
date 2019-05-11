@@ -11,7 +11,7 @@
 3C - How to find the file that has all the different shapes like box , sphere
 3D - How to add one shape to fField, move it, rotate it. Assign a basic color with Albedo. Box
 3E - how to add a 2nd shape, add a color and have them both in the same scene.  Sphere . Rinse repeat for more shapes
-3F - How to use something like uSeconds and uBeats to make a shape move (sin) and rotate (endlessly)
+3F - How to use something like uSeconds and uBeats (tied to bpm) to make a shape move (sin) and rotate (endlessly)
 
 4A - How to find different ways to combine functions like fOpUnionRound, fOpUnionChamfer, intersection, difference, show with a box and a sphere. Show mercury library online for references.
 
