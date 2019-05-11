@@ -19,7 +19,8 @@
 6A - shared functions. Are only available inside of the fField function.
    Show how to add a new function to shared and explain how this is then available in Ffield.
 
-7A - Uniforms. How to create them , best place to put them. Difference between global uniforms. Or scene  How to add them to the Curve editor.
+7A - How to find pre defined uniforms. Uniforms.xml inside of templates
+7B - Uniforms. How to create them , best place to put them. Difference between global uniforms. Or scene  How to add them to the Curve editor.
 How to draw some basic animations with a cube, 2 vec3 , position, rotation.
-7B - How to find pre defined uniforms. Uniforms.xml inside of templates. 
+ 
 7C -  
